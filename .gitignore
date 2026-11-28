@@ -1,0 +1,10 @@
+# Configuração e dados do servidor (nunca vão para o repositório)
+_core/_includes/config.php
+**/impressao/login.json
+
+# Logs e arquivos gerados no servidor
+error_log
+*.log
+
+# Backups compactados
+*.zip
